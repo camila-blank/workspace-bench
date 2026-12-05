@@ -58,6 +58,5 @@ Kept for the record; they describe the benchmark as it was when they were writte
 |---|---|
 | [summary_mode_validation.md](summary_mode_validation.md), [summary_mode_audits/](summary_mode_audits/) | The validation of summary mode before it became the default, and its audits. |
 | [archive/](archive/README.md) | Results write-ups of finished plans. |
-| [results/eval_review/](results/eval_review/README.md) | The score charts and table of the eval review: five methods on every eval and on the macros, for Qwen3.6-27B. |
 | [open_work.md](open_work.md) | Open work. |
 | `../plans/` | Numbered design notes. |
