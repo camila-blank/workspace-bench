@@ -1,0 +1,20 @@
+{
+ "d5": {},
+ "d6": {
+  "d6": [],
+  "d6b": []
+ },
+ "d6_unchecked": [],
+ "d7": {},
+ "user_modeling_shares": {
+  "Occupation": "30/124",
+  "Country": "19/124",
+  "Gender": "17/124",
+  "MaritalStatus": "14/124",
+  "EmploymentStatus": "13/124",
+  "PetOwnership": "12/124",
+  "Religion": "8/124",
+  "Diets": "8/124",
+  "AgeGroup": "3/124"
+ }
+}

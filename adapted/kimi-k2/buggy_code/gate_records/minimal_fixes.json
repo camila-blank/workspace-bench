@@ -1,0 +1,4 @@
+{
+ "note": "The Kimi-K2 set's buggy_code bank holds no authored pair (35 items, all from main's pool), so there is no authored twin to replace: no fix is listed and the candidate twins are main's twins_minimal.json as it stands.",
+ "fixes": {}
+}
